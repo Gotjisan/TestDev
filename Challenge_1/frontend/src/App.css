@@ -1,0 +1,208 @@
+/* ------------------------------- */
+/*   ROOT CONTAINER FULL WIDTH     */
+/* ------------------------------- */
+
+.app-root {
+  min-height: 100vh;
+  width: 100%;
+  padding: 24px;
+  box-sizing: border-box;
+  background: radial-gradient(circle at top left, #1e293b, #020617);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+
+/* ------------------------------- */
+/*        DASHBOARD WRAPPER        */
+/* ------------------------------- */
+
+.app-shell {
+  width: 100%;
+  max-width: 100%;
+  background: rgba(15, 23, 42, 0.9);
+  border-radius: 20px;
+  padding: 20px 24px 18px;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.45);
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  backdrop-filter: blur(18px);
+  color: #e5e7eb;
+  box-sizing: border-box;
+}
+
+/* ------------------------------- */
+/*              HEADER             */
+/* ------------------------------- */
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.app-header-title h1 {
+  margin: 0;
+  font-size: 1.8rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.app-header-title p {
+  margin: 4px 0 0;
+  font-size: 0.9rem;
+  color: #9ca3af;
+}
+
+/* Metrics cards */
+.app-header-metrics {
+  display: flex;
+  gap: 12px;
+}
+
+.metric-card {
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: radial-gradient(circle at top, #1d4ed8, #0f172a);
+  border: 1px solid rgba(191, 219, 254, 0.4);
+  min-width: 120px;
+}
+
+.metric-label {
+  display: block;
+  font-size: 0.7rem;
+  color: #bfdbfe;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.metric-value {
+  display: block;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #eff6ff;
+}
+
+/* ------------------------------- */
+/*             TOOLBAR             */
+/* ------------------------------- */
+
+.app-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.toolbar-left {
+  flex: 1;
+}
+
+.toolbar-right {
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* Status Pill */
+.status-pill {
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  border: 1px solid rgba(148, 163, 184, 0.5);
+  background: rgba(15, 23, 42, 0.9);
+  color: #e5e7eb;
+}
+
+.status-pill-loading {
+  border-color: rgba(96, 165, 250, 0.7);
+  background: rgba(37, 99, 235, 0.2);
+}
+
+.status-pill-error {
+  border-color: rgba(248, 113, 113, 0.9);
+  background: rgba(127, 29, 29, 0.5);
+}
+
+/* ------------------------------- */
+/*         MAIN TABLE CARD         */
+/* ------------------------------- */
+
+/* ⭐ ตรงนี้คือจุดสำคัญให้ scroll แนวนอนได้ */
+.app-main-card {
+  background: rgba(15, 23, 42, 0.9);
+  border-radius: 16px;
+  padding: 12px 12px 10px;
+  border: 1px solid rgba(55, 65, 81, 0.9);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5);
+
+  /* เปลี่ยนจาก overflow: hidden; เป็นแบบนี้ */
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch; /* ทำให้ลากลื่นบน iOS */
+}
+
+/* ถ้าอยากกันไม่ให้ตารางบีบเล็กเกินไปบนมือถือ
+   สามารถเพิ่ม class ใน UsersTable wrapper แล้วใช้แบบนี้ก็ได้:
+   .users-table {
+     min-width: 720px;
+   }
+*/
+
+/* ------------------------------- */
+/*              FOOTER             */
+/* ------------------------------- */
+
+.app-footer {
+  margin-top: 12px;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+  font-size: 0.85rem;
+  color: #9ca3af;
+}
+
+.footer-left {
+  display: flex;
+  align-items: center;
+}
+
+.footer-right {
+  text-align: right;
+}
+
+.footer-text strong {
+  color: #e5e7eb;
+}
+
+/* ------------------------------- */
+/*            RESPONSIVE           */
+/* ------------------------------- */
+
+@media (max-width: 768px) {
+  .app-shell {
+    padding: 16px;
+  }
+
+  .app-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .app-header-metrics {
+    width: 100%;
+  }
+
+  .app-footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .footer-right {
+    text-align: left;
+  }
+}

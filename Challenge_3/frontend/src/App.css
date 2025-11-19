@@ -1,0 +1,302 @@
+/* ===== Global layout & background ===== */
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background: #020617;
+  overflow-x: hidden;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+
+.app-root {
+  min-height: 100vh;
+  width: 100%;
+  padding: 24px;
+  box-sizing: border-box;
+  background: radial-gradient(circle at top left, #1e293b, #020617);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.app-shell {
+  width: 100%;
+  max-width: 100%;
+  background: rgba(15, 23, 42, 0.9);
+  border-radius: 20px;
+  padding: 20px 24px 18px;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.45);
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  backdrop-filter: blur(18px);
+  color: #e5e7eb;
+  box-sizing: border-box;
+}
+
+/* ===== Quotes section ===== */
+
+.quotes-section {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* header */
+
+.quotes-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.quotes-header h1 {
+  margin: 0;
+  font-size: 1.7rem;
+  font-weight: 700;
+}
+
+.quotes-header p {
+  margin: 4px 0 0;
+  font-size: 0.9rem;
+  color: #9ca3af;
+}
+
+/* primary symbol badge */
+
+.quotes-header-badge {
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: radial-gradient(circle at top, #22c55e, #0f172a);
+  border: 1px solid rgba(187, 247, 208, 0.6);
+  min-width: 120px;
+  text-align: right;
+}
+
+.quotes-badge-label {
+  display: block;
+  font-size: 0.7rem;
+  color: #bbf7d0;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.quotes-badge-value {
+  display: block;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #f0fdf4;
+}
+
+/* toolbar */
+
+.quotes-toolbar {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 4px;
+}
+
+.quotes-input-wrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.quotes-input-label {
+  font-size: 0.8rem;
+  color: #9ca3af;
+}
+
+.quotes-input {
+  width: 100%;
+  padding: 8px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.7);
+  background: rgba(15, 23, 42, 0.9);
+  color: #e5e7eb;
+  font-size: 0.9rem;
+  outline: none;
+}
+
+.quotes-input::placeholder {
+  color: #6b7280;
+}
+
+.quotes-input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 1px rgba(59, 130, 246, 0.6);
+}
+
+/* connection status */
+
+.quotes-connection-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.quotes-status-pill {
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  border: 1px solid rgba(148, 163, 184, 0.7);
+  background: rgba(15, 23, 42, 0.9);
+}
+
+.quotes-status-pill-green {
+  border-color: rgba(22, 163, 74, 0.9);
+  background: rgba(22, 163, 74, 0.2);
+  color: #bbf7d0;
+}
+
+.quotes-status-pill-yellow {
+  border-color: rgba(245, 158, 11, 0.9);
+  background: rgba(245, 158, 11, 0.2);
+  color: #fef9c3;
+}
+
+.quotes-status-pill-red {
+  border-color: rgba(239, 68, 68, 0.9);
+  background: rgba(239, 68, 68, 0.2);
+  color: #fecaca;
+}
+
+.quotes-error-text {
+  font-size: 0.8rem;
+  color: #fecaca;
+}
+
+/* layout */
+
+.quotes-layout {
+  display: flex;
+  gap: 18px;
+  margin-top: 6px;
+}
+
+/* cards */
+
+.quotes-card {
+  background: rgba(15, 23, 42, 0.95);
+  border-radius: 16px;
+  border: 1px solid rgba(55, 65, 81, 0.95);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5);
+  padding: 10px 12px 12px;
+  box-sizing: border-box;
+}
+
+.quotes-card-table {
+  flex: 1.6;
+  min-width: 0;
+}
+
+.quotes-card-chart {
+  flex: 1;
+  min-width: 260px;
+  max-width: 360px;
+}
+
+/* card header/body */
+
+.quotes-card-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.quotes-card-header h2 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.quotes-card-subtitle {
+  font-size: 0.8rem;
+  color: #9ca3af;
+}
+
+.quotes-count {
+  font-size: 0.8rem;
+  color: #9ca3af;
+}
+
+.quotes-card-body {
+  font-size: 0.9rem;
+}
+
+/* table body area – ให้เลื่อนแนวตั้งถ้าสูงเกิน */
+
+.quotes-table-body {
+  max-height: 520px;
+  overflow-y: auto;
+}
+
+/* responsive */
+
+@media (max-width: 960px) {
+  .quotes-layout {
+    flex-direction: column;
+  }
+
+  .quotes-card-chart {
+    max-width: 100%;
+  }
+
+  .quotes-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .quotes-connection-wrapper {
+    justify-content: flex-start;
+  }
+
+  .quotes-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .quotes-header-badge {
+    align-self: flex-start;
+  }
+
+  .app-shell {
+    padding: 16px;
+  }
+}
+
+/* ===== Mini chart (canvas) ===== */
+
+.mini-chart-root {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.mini-chart-title {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  color: #9ca3af;
+  margin-bottom: 2px;
+}
+
+.mini-chart-canvas {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+  border: 1px solid rgba(75, 85, 99, 0.9);
+  background: #020617; /* ให้ตรงกับ fill ใน canvas */
+}
+

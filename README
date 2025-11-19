@@ -1,0 +1,29 @@
+# Coding Challenges
+
+This repo contains my solutions for:
+
+- Challenge 1 – Users table + aggregates
+- Challenge 2 – Org tree / file explorer
+- Challenge 3 – Realtime quotes dashboard (WebSocket)
+
+Each challenge is self-contained under `challenge-X/backend` and `challenge-X/frontend`.
+
+## Scripts
+Compact Disc:
+- `cd Challenge_X/frontend`
+- `cd Challenge_X/backend`
+
+Backend:
+- `npm run dev` – start server (port from `.env`, default 3001)
+- `npm run test` – run backend tests
+
+Frontend:
+- `npm run dev` – start Vite dev server (default port 3000)
+
+## Environment & CORS
+
+Each backend has `.env`:
+
+```env
+PORT=3001
+CORS_ORIGIN=http://localhost:3000
