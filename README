@@ -8,6 +8,11 @@ This repo contains my solutions for:
 
 Each challenge is self-contained under `challenge-X/backend` and `challenge-X/frontend`.
 
+## Prerequisites
+
+- Node.js (v24+ recommended)
+- npm (comes with Node.js)
+
 ## Scripts
 Compact Disc:
 - `cd Challenge_X/frontend`
